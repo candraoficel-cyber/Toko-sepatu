@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOKO CANDRA ARDIANSAH</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        utama: '#900020', // Merah Maroon Elegan
+                        abu: '#E5E5E5',   // Abu-abu Bersih/Modern
+                        gelap: '#333333',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .hover-card {
+                @apply transition-all duration-300 ease-in-out transform hover:-translate-y-2 hover:shadow-xl;
+            }
+            .hover-img {
+                @apply transition-transform duration-500 ease-in-out hover:scale-110;
+            }
+        }
+    </style>
+</head>
+<body class="bg-abu text-gelap font-sans">
+
+    <!-- Navigasi Sederhana -->
+    <nav class="bg-utama text-white py-4 px-6 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold">TOKO CANDRA ARDIANSAH</h1>
+            <div class="hidden md:flex gap-8">
+                <a href="#beranda" class="hover:text-abu">Beranda</a>
+                <a href="#produk" class="hover:text-abu">Produk</a>
+                <a href="#fashion" class="hover:text-abu">Fashion</a>
+                <a href="#lokasi" class="hover:text-abu">Lokasi</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slide 1: Beranda -->
+    <section id="beranda" class="min-h-[90vh] flex items-center bg-gradient-to-r from-abu to-white py-16 px-6">
+        <div class="container mx-auto grid md:grid-cols-2 gap-10 items-center">
+            <div class="order-2 md:order-1">
+                <h2 class="text-[clamp(2.5rem,5vw,4rem)] font-extrabold text-utama leading-tight">
+                    TOKO CANDRA ARDIANSAH
+                </h2>
+                <p class="text-lg md:text-xl mt-4 text-gelap/80">
+                    Temukan koleksi sepatu terbaik dengan kualitas tinggi dan gaya terkini hanya di sini.
+                </p>
+                <a href="#produk" class="inline-block mt-8 bg-utama text-white px-8 py-3 rounded-lg font-semibold hover:bg-utama/90 transition-colors">
+                    Lihat Koleksi
+                </a>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative rounded-xl overflow-hidden shadow-2xl w-[80%] md:w-[60%] aspect-[3/4]">
+                    <!-- Gambar Model Memakai Sepatu -->
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Model memakai sepatu gaya terbaru" 
+                         class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 2: Produk -->
+    <section id="produk" class="py-20 px-6 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,3vw,3rem)] font-bold text-utama">Koleksi Produk Kami</h2>
+                <p class="text-gelap/70 mt-2 max-w-2xl mx-auto">Berbagai pilihan sepatu dengan kualitas terbaik, desain menarik, dan harga terjangkau.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Kartu Produk 1 -->
+                <div class="bg-abu/30 rounded-xl p-5 shadow-md hover-card">
+                    <div class="overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="Sepatu Klasik Kulit" 
+                             class="w-full h-56 object-cover hover-img">
+                    </div>
+                    <h3 class="text-xl font-bold text-utama">Sepatu Klasik Kulit</h3>
+                    <p class="text-sm text-gelap/80 my-3 leading-relaxed">
+                        Terbuat dari bahan kulit asli pilihan, dirancang khusus untuk kenyamanan sepanjang hari. Desain elegan cocok untuk acara formal maupun semi-formal, tahan lama dan awet bertahun-tahun. Jahitan rapi dan sol karet anti selip.
+                    </p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-lg font-extrabold text-utama">Rp 350.000</span>
+                        <button class="bg-utama text-white px-4 py-2 rounded hover:bg-utama/90 transition">Beli</button>
+                    </div>
+                </div>
+
+                <!-- Kartu Produk 2 -->
+                <div class="bg-abu/30 rounded-xl p-5 shadow-md hover-card">
+                    <div class="overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="Sepatu Olahraga Sporty" 
+                             class="w-full h-56 object-cover hover-img">
+                    </div>
+                    <h3 class="text-xl font-bold text-utama">Sepatu Olahraga Sporty</h3>
+                    <p class="text-sm text-gelap/80 my-3 leading-relaxed">
+                        Teknologi bantalan udara yang canggih memberikan perlindungan maksimal pada kaki saat bergerak. Bahan jaring yang lentur dan ringan membuat kaki tetap bernapas. Sangat cocok untuk lari, gym, atau aktivitas harian yang aktif.
+                    </p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-lg font-extrabold text-utama">Rp 280.000</span>
+                        <button class="bg-utama text-white px-4 py-2 rounded hover:bg-utama/90 transition">Beli</button>
+                    </div>
+                </div>
+
+                <!-- Kartu Produk 3 -->
+                <div class="bg-abu/30 rounded-xl p-5 shadow-md hover-card">
+                    <div class="overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1605348532760-6753d5119d8a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="Sepatu Santai Kasual" 
+                             class="w-full h-56 object-cover hover-img">
+                    </div>
+                    <h3 class="text-xl font-bold text-utama">Sepatu Santai Kasual</h3>
+                    <p class="text-sm text-gelap/80 my-3 leading-relaxed">
+                        Gaya santai yang kekinian, pas dipadukan dengan celana jeans atau celana pendek. Bahan kanvas berkualitas tinggi yang lembut dan kuat. Ringan dibawa kemana saja, memberikan kesan muda, segar, dan selalu modis di setiap langkah.
+                    </p>
+                    <div class="mt-4 flex justify-between items-center">
+                        <span class="text-lg font-extrabold text-utama">Rp 195.000</span>
+                        <button class="bg-utama text-white px-4 py-2 rounded hover:bg-utama/90 transition">Beli</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide Sebelum Terakhir: Fashion -->
+    <section id="fashion" class="py-20 px-6 bg-abu/40">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,3vw,3rem)] font-bold text-utama">FASHION & GAYA SEPATU</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <p class="text-gelap/90 leading-relaxed text-justify mb-4">
+                        Sepatu bukan sekadar alas kaki, melainkan elemen utama dalam dunia fashion dan penentu gaya seseorang. Sejarah mencatat bahwa sepatu selalu menjadi bagian penting dari identitas dan penampilan. Memilih jenis sepatu yang tepat dapat mengubah keseluruhan tampilan, menaikkan tingkat kepercayaan diri, dan menunjukkan selera seni pemakainya. Tren sepatu selalu berkembang mengikuti zaman, dari model klasik yang tak lekang oleh waktu hingga desain futuristik yang penuh warna dan bentuk unik.
+                    </p>
+                    <p class="text-gelap/90 leading-relaxed text-justify mb-4">
+                        Namun, di balik keindahan desain, kenyamanan dan kualitas adalah kunci utama. Sepatu berkualitas tinggi dibuat dengan standar ketat, memperhatikan anatomi kaki manusia agar tetap nyaman dipakai berjam-jam tanpa rasa sakit atau lelah. Bahan yang digunakan harus tahan terhadap cuaca panas maupun hujan, serta memiliki ketahanan bentuk agar tidak mudah rusak. Menggabungkan unsur gaya, tren masa kini, kenyamanan luar biasa, dan kualitas material yang prima adalah filosofi utama kami dalam menyediakan setiap pasang sepatu untuk Anda.
+                    </p>
+                    <p class="text-gelap/90 leading-relaxed text-justify">
+                        Gaya berbicara tentang siapa Anda tanpa perlu berkata-kata. Jadikan setiap langkah Anda berarti dengan sepatu yang tidak hanya indah dilihat mata, tetapi juga bersahabat dengan kaki Anda.
+                    </p>
+                </div>
+                <div class="order-1 md:order-2 relative">
+                    <img src="https://images.unsplash.com/photo-1556228453-efd6c164a340?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Koleksi sepatu dalam berbagai gaya fashion" 
+                         class="w-full h-auto rounded-xl shadow-lg">
+                    <div class="absolute -bottom-4 -left-4 bg-utama text-white p-3 rounded-lg shadow-md">
+                        <i class="fa fa-star"></i> Gaya Terbaik
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide Terakhir: Lokasi -->
+    <section id="lokasi" class="py-20 px-6 bg-white">
+        <div class="container mx-auto max-w-3xl text-center">
+            <h2 class="text-[clamp(1.8rem,3vw,3rem)] font-bold text-utama mb-10">Lokasi Kami</h2>
+            
+            <!-- Kotak Alamat Estetik Merah Maroon -->
+            <div class="bg-utama text-white p-8 rounded-2xl shadow-2xl transform hover:scale-[1.02] transition-transform">
+                <i class="fa fa-map-marker text-5xl mb-4"></i>
+                <h3 class="text-2xl font-semibold mb-3">TOKO CANDRA ARDIANSAH</h3>
+                <p class="text-lg font-medium leading-relaxed">
+                    Plimer 3, Desa Songo Makmur, <br>
+                    Jalur 10, Pada Dam.
+                </p>
+                <div class="mt-6 pt-4 border-t border-white/30">
+                    <p class="text-sm opacity-90">Buka Setiap Hari: 08.00 - 21.00 WIB</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gelap text-white py-6 text-center">
+        <p>&copy; 2026 TOKO CANDRA ARDIANSAH. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
